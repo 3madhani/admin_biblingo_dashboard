@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "322140265929",
+    "project_id": "bold-network-440420-n2",
+    "storage_bucket": "bold-network-440420-n2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:322140265929:android:b36710f742b0f1c7915c18",
+        "android_client_info": {
+          "package_name": "com.example.admin_biblingo_dashboard"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBRxhvkVqIqS4FRNwcWvNL4h5LhwojKTkU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
